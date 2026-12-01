@@ -1,12 +1,19 @@
 {
   "name": "claude-mods",
   "description": "Personal Claude Code mods",
-  "owner": { "name": "paulsturgess" },
+  "owner": {
+    "name": "paulsturgess"
+  },
   "plugins": [
     {
       "name": "pr-issue-links",
       "source": "./pr-issue-links",
       "description": "Shows the current branch's PR closing and related issue links in the footer"
+    },
+    {
+      "name": "session-goal",
+      "source": "./session-goal",
+      "description": "Shows a one-line goal for the session in the footer, written by Haiku or set with /goal"
     }
   ]
 }

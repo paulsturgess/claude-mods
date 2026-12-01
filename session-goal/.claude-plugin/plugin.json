@@ -1,0 +1,19 @@
+{
+  "name": "session-goal",
+  "version": "0.1.0",
+  "description": "Shows a one-line goal for the session in the footer, written by Haiku or set with /goal",
+  "author": {
+    "name": "paulsturgess"
+  },
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "max_length": {
+      "type": "number",
+      "title": "Goal length",
+      "description": "The most characters the goal line holds",
+      "default": 200,
+      "min": 40,
+      "max": 300
+    }
+  }
+}
