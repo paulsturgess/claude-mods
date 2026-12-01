@@ -1,0 +1,9 @@
+{
+  "name": "pr-issue-links",
+  "version": "0.1.0",
+  "description": "Shows the current branch's PR closing and related issue links in the footer",
+  "author": {
+    "name": "paulsturgess"
+  },
+  "types": "./types/index.d.ts"
+}

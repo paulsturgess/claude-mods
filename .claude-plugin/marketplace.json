@@ -1,0 +1,12 @@
+{
+  "name": "claude-mods",
+  "description": "Personal Claude Code mods",
+  "owner": { "name": "paulsturgess" },
+  "plugins": [
+    {
+      "name": "pr-issue-links",
+      "source": "./pr-issue-links",
+      "description": "Shows the current branch's PR closing and related issue links in the footer"
+    }
+  ]
+}
